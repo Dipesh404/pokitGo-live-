@@ -1,0 +1,6 @@
+{
+  "name": "PokitGo Live Studio",
+  "description": "Live cricket RTMP broadcast studio for streaming camera video with real-time HTML5 scoreboard and ad overlays to YouTube Live.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

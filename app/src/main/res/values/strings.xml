@@ -1,0 +1,91 @@
+<resources>
+    <string name="app_name">PokitGo Live Studio</string>
+    <string name="studio_brand_subtitle">PokitGo Commerce OPC Pvt. Ltd.</string>
+
+    <!-- Status & Telemetry -->
+    <string name="status_offline">OFFLINE</string>
+    <string name="status_connecting">CONNECTING</string>
+    <string name="status_live">LIVE</string>
+    <string name="status_reconnecting">RECONNECTING</string>
+    <string name="telemetry_bitrate_format">%.1f Mbps</string>
+    <string name="telemetry_fps_format">%d FPS</string>
+    <string name="telemetry_battery_format">%d%%</string>
+    <string name="telemetry_zoom_format">%.1fx</string>
+
+    <!-- Controls -->
+    <string name="cd_go_live">Start live stream</string>
+    <string name="cd_stop_stream">Stop live stream</string>
+    <string name="cd_switch_camera">Switch between rear and front camera</string>
+    <string name="cd_mute_mic">Toggle commentary microphone mute</string>
+    <string name="cd_audio_mixer">Open audio mixer settings</string>
+    <string name="cd_toggle_overlay">Toggle scoreboard web overlay visibility</string>
+    <string name="cd_reload_overlay">Reload scoreboard web overlay</string>
+    <string name="cd_open_settings">Open stream setup drawer</string>
+    <string name="cd_close_settings">Close stream setup drawer</string>
+    <string name="cd_toggle_exposure">Toggle exposure compensation control</string>
+    <string name="cd_toggle_key_visibility">Toggle stream key visibility</string>
+    <string name="cd_zoom_slider">Camera digital zoom slider</string>
+    <string name="cd_exposure_slider">Camera exposure slider</string>
+    <string name="cd_standby_backdrop">Cricket stadium broadcast studio background</string>
+    <string name="label_go_live">GO LIVE</string>
+    <string name="label_stop">STOP</string>
+
+    <!-- Setup Drawer -->
+    <string name="setup_title">Stream Setup</string>
+    <string name="setup_rtmp_section">YouTube RTMP Destination</string>
+    <string name="setup_rtmp_url_label">RTMP Server URL</string>
+    <string name="setup_stream_key_label">YouTube Stream Key</string>
+    <string name="setup_stream_key_hint">Paste stream key from YouTube Studio</string>
+    <string name="setup_overlay_section">HTML5 Broadcast Overlay</string>
+    <string name="setup_overlay_url_label">Overlay URL (overlay.html)</string>
+    <string name="setup_overlay_reload">Reload Overlay</string>
+    <string name="setup_overlay_hint">Transparent scoreboard &amp; video ads composited into RTMP output</string>
+    <string name="setup_quality_section">Video Quality &amp; Bitrate</string>
+    <string name="setup_adaptive_bitrate">Adaptive Bitrate</string>
+    <string name="setup_adaptive_bitrate_desc">Auto-lower bitrate on weak 4G/5G signal</string>
+    <string name="setup_auto_reconnect">Auto-Reconnect (3s)</string>
+    <string name="setup_auto_reconnect_desc">Retry automatically if mobile network drops</string>
+    <string name="setup_save_button">Save &amp; Apply</string>
+    <string name="setup_saved_toast">Broadcast settings saved</string>
+    <string name="setup_missing_key_error">Enter your YouTube Stream Key in Stream Setup before going live.</string>
+    <string name="setup_missing_rtmp_error">Enter a valid rtmp:// or rtmps:// server URL.</string>
+
+    <!-- Audio Mixer -->
+    <string name="mixer_title">Audio Mixer</string>
+    <string name="mixer_mic_title">Commentary Microphone</string>
+    <string name="mixer_mic_active">Live mic input enabled</string>
+    <string name="mixer_mic_muted">Microphone muted</string>
+    <string name="mixer_webview_title">Internal WebView Ad Audio</string>
+    <string name="mixer_webview_desc">Routes 5s/10s/15s sponsor video ad audio from overlay.html into YouTube Live (Android 10+).</string>
+    <string name="mixer_webview_on">Audio capture armed</string>
+    <string name="mixer_webview_off">Mic only (ad audio muted on stream)</string>
+    <string name="mixer_webview_unsupported">Requires Android 10 (API 29) or higher</string>
+    <string name="mixer_close">Done</string>
+
+    <!-- Dialogs -->
+    <string name="dialog_stop_title">End Live Broadcast?</string>
+    <string name="dialog_stop_message">Viewers on YouTube Live will be disconnected immediately. Are you sure you want to stop streaming?</string>
+    <string name="dialog_stop_confirm">Stop Stream</string>
+    <string name="dialog_stop_cancel">Keep Streaming</string>
+
+    <!-- Permissions -->
+    <string name="perm_title">Broadcast Access Required</string>
+    <string name="perm_body">PokitGo Live Studio needs Camera and Microphone access to capture your cricket match and stream commentary live to YouTube.</string>
+    <string name="perm_grant_button">Grant Camera &amp; Mic Access</string>
+    <string name="perm_camera_chip">Camera2 Video</string>
+    <string name="perm_mic_chip">Commentary Audio</string>
+    <string name="perm_overlay_chip">Live HTML5 Overlay</string>
+    <string name="perm_denied_hint">If permission was permanently denied, enable Camera and Microphone in Android App Settings.</string>
+    <string name="perm_open_settings">Open Settings</string>
+
+    <!-- Hint / Overlay Status -->
+    <string name="hud_tap_to_wake">Tap viewfinder to show controls</string>
+    <string name="hud_reconnecting_detail">Network drop detected. Retrying in %ds...</string>
+    <string name="hud_overlay_hidden">Overlay hidden</string>
+    <string name="hud_overlay_loaded">Overlay active</string>
+    <string name="hud_overlay_reloading">Reloading overlay...</string>
+    <string name="hud_overlay_error">Overlay failed to load</string>
+    <string name="hud_battery_low">Low Battery (%d%%)</string>
+    <string name="hud_exposure_label">EV %+d</string>
+    <string name="hud_abr_label">ABR %d kbps</string>
+</resources>
